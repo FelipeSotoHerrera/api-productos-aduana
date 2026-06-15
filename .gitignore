@@ -1,0 +1,42 @@
+# Dependencias de Node
+node_modules/
+jspm_packages/
+web_modules/
+
+# Depuración y Logs de error de npm
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Archivos de configuración de variables de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Carpeta de diagnóstico y caché de procesos de Node
+.pnpm-debug.log*
+.npm
+.eslintcache
+
+# Archivos temporales e innecesarios del Sistema Operativo
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Configuración local de editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
